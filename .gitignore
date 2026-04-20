@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+chroma_text/
+.env
+*.log
+.claude/
